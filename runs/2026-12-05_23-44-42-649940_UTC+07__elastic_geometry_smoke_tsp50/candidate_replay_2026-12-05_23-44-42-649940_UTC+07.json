@@ -1,0 +1,165 @@
+{
+  "checks": [
+    {
+      "instance": 0,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 0,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 1,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 1,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 2,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 2,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 3,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 3,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 4,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 4,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 5,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 5,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 6,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 6,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 7,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 7,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 8,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 8,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 9,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 9,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 10,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 10,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 11,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 11,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 12,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 12,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 13,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 13,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 14,
+      "mode": "isotropic",
+      "completed": 256
+    },
+    {
+      "instance": 14,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 15,
+      "mode": "full_geometry",
+      "completed": 256
+    },
+    {
+      "instance": 15,
+      "mode": "isotropic",
+      "completed": 256
+    }
+  ],
+  "identical_candidate_and_generation_costs": true
+}

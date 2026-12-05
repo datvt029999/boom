@@ -1,0 +1,27 @@
+{
+  "pools": {
+    "train": {
+      "instances": 256,
+      "anchor_slots": 1024,
+      "neighbor_slots": 16384,
+      "valid_neighbors": 14654,
+      "max_abs_cost_error": 0.0
+    },
+    "val": {
+      "instances": 32,
+      "anchor_slots": 128,
+      "neighbor_slots": 2048,
+      "valid_neighbors": 1840,
+      "max_abs_cost_error": 0.0
+    }
+  },
+  "search": {
+    "records": 64,
+    "paired_initial_states": 16,
+    "counts": {
+      "candidate_post2": 32,
+      "time_post2": 32
+    },
+    "sha256": "7aeca9f6c5cdd1635eea9ce3a58564ea8f1c9a3d62442dfa6ac08e66516d0534"
+  }
+}

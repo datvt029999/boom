@@ -1,0 +1,19 @@
+{
+  "split": "val",
+  "pool": "3186737d7c59d75a8a02f9336b873c0bdef44aa5c28b757bdfc8fb9024cb2272",
+  "representation": "482ee8e9e11e12f316f8d1894f4658828757baf00bf66d96b18d422427b8637b",
+  "normalizer": "9c21929811ad29a63be04530d9fb10758a764e6092d7952c91f0bd7ef0dc1818",
+  "formula": "trace-d-second-moment-v1",
+  "latent_dim": 32,
+  "shrinkage": 0.1,
+  "tol": 1e-10,
+  "sha256": "2f92032b6001b66e18165a36b62fafc159ebb58f272f4e810e7324f17aae711d",
+  "rows": 128,
+  "valid": 117,
+  "by_anchor": [
+    1.0,
+    1.0,
+    0.90625,
+    0.75
+  ]
+}

@@ -1,0 +1,54 @@
+[2026-12-05 23:44:42] artifacts.py(132) : Run directory: C:\Users\Long_He\Downloads\Can xong gap\prj\elastic_co_lite\runs\2026-12-05_23-44-42-649940_UTC+07__elastic_geometry_smoke_tsp50
+[2026-12-05 23:44:42] artifacts.py(133) : Configuration: {'experiment': {'name': 'elastic_geometry_smoke_tsp50', 'seed': 42, 'device': 'cpu', 'dtype': 'float32', 'num_threads': 4, 'interop_threads': 1, 'pilot_walltime_hours': 4.0, 'package': 'elastic_co_lite'}, 'problem': {'name': 'euclidean_tsp', 'size': 50, 'objective_dtype': 'float64', 'distance_rounding': False, 'improve_tol': 1e-10}, 'data': {'train_instances': 256, 'val_instances': 32, 'test_instances': 64, 'anchors_per_instance': 4, 'anchor_counts': [1, 1, 1, 1], 'partial_anchor_2opt_caps': [10], 'offline_local_opt_cap': 200, 'neighbors_per_anchor': 16, 'neighbor_counts': [4, 4, 4, 4], 'neighbor_refine_cap': 50, 'random_repair_cuts': [4, 5, 6], 'dedup_retries': 8}, 'model': {'input_dim': 3, 'hidden_dim': 32, 'context_dim': 64, 'latent_dim': 32, 'instance_encoder': {'layers': 1, 'heads': 4, 'ff_dim': 64, 'ff_activation': 'relu', 'norm': 'post', 'dropout': 0.0}, 'solution_encoder': {'message_layers': 1, 'message_activation': 'silu', 'attr_dim': 2, 'edge_dim': 1, 'pooling': 'mean_max', 'readout_hidden': 96}, 'normalizer': {'ema_decay': 0.99, 'std_floor': 0.001}, 'metric': {'hidden_dim': 64, 'activation': 'silu', 'rank': 4, 'a_min': 0.5, 'a_max': 2.0, 'u_max': 2.0, 'output_init_std': 0.001, 'learn_scale': False, 'trace_normalize': True, 'covariance_floor': 0.0001}, 'decoder': {'film_hidden': 96, 'film_activation': 'silu', 'film_layernorm': False, 'score_dim': 32}}, 'training': {'optimizer': 'adamw', 'betas': [0.9, 0.999], 'eps': 1e-08, 'weight_decay': 5e-05, 'grad_clip': 1.0, 'neighbor_chunk_size': 16, 'num_workers': 0, 'protocol': 'two_stage', 'representation_updates': 600, 'batch_size': 16, 'lr': 0.001, 'geometry_updates': 300, 'geometry_batch_size': 32, 'geometry_lr': 0.001, 'shrinkage': 0.1, 'anchors_per_instance': 2, 'rec_tours_per_anchor': 2}, 'search': {'backend': 'gaussian_es', 'population_size': 1, 'offspring': 4, 'policy': 'local_repair', 'repair_cut_size': 6, 'init_2opt_max_moves': 200, 'post_2opt_max_moves': 2, 'two_opt': 'best_improvement', 'acceptance': 'strict_improvement', 'test_time_training': False, 'sigma_grid': [0.05, 0.1, 0.2, 0.4]}, 'evaluation': {'pilot_instances': 16, 'anchors_per_instance': 4, 'proposals_per_anchor': 32, 'oracle_neighbors_pilot': 64, 'candidate_budgets': [16, 32, 64, 128, 256], 'time_budgets_s': [0.1, 0.25, 0.5, 1.0, 2.0], 'relative_targets_pct': [1.0], 'search_seeds': [42], 'bootstrap_resamples': 2000, 'primary_modes': ['isotropic', 'full_geometry'], 'primary_candidate': 128, 'primary_time_s': 1.0, 'direction_sigma': 0.1}}
+[2026-12-05 23:45:09] two_stage.py(128) : Training started: stage=representation max_updates=600
+[2026-12-05 23:45:10] two_stage.py(154) : Completed representation epoch 1 at step 16, validation BCE 0.494841
+[2026-12-05 23:45:10] two_stage.py(154) : Completed representation epoch 2 at step 32, validation BCE 0.487601
+[2026-12-05 23:45:10] two_stage.py(154) : Completed representation epoch 3 at step 48, validation BCE 0.482523
+[2026-12-05 23:45:11] two_stage.py(154) : Completed representation epoch 4 at step 64, validation BCE 0.477065
+[2026-12-05 23:45:11] two_stage.py(154) : Completed representation epoch 5 at step 80, validation BCE 0.473410
+[2026-12-05 23:45:11] two_stage.py(154) : Completed representation epoch 6 at step 96, validation BCE 0.473402
+[2026-12-05 23:45:12] two_stage.py(154) : Completed representation epoch 7 at step 112, validation BCE 0.457965
+[2026-12-05 23:45:12] two_stage.py(154) : Completed representation epoch 8 at step 128, validation BCE 0.444307
+[2026-12-05 23:45:13] two_stage.py(154) : Completed representation epoch 9 at step 144, validation BCE 0.427658
+[2026-12-05 23:45:13] two_stage.py(154) : Completed representation epoch 10 at step 160, validation BCE 0.419523
+[2026-12-05 23:45:13] two_stage.py(154) : Completed representation epoch 11 at step 176, validation BCE 0.413017
+[2026-12-05 23:45:14] two_stage.py(154) : Completed representation epoch 12 at step 192, validation BCE 0.392663
+[2026-12-05 23:45:14] two_stage.py(154) : Completed representation epoch 13 at step 208, validation BCE 0.382466
+[2026-12-05 23:45:15] two_stage.py(154) : Completed representation epoch 14 at step 224, validation BCE 0.376769
+[2026-12-05 23:45:15] two_stage.py(154) : Completed representation epoch 15 at step 240, validation BCE 0.371910
+[2026-12-05 23:45:15] two_stage.py(154) : Completed representation epoch 16 at step 256, validation BCE 0.364296
+[2026-12-05 23:45:16] two_stage.py(154) : Completed representation epoch 17 at step 272, validation BCE 0.360496
+[2026-12-05 23:45:16] two_stage.py(154) : Completed representation epoch 18 at step 288, validation BCE 0.368945
+[2026-12-05 23:45:17] two_stage.py(154) : Completed representation epoch 19 at step 304, validation BCE 0.357209
+[2026-12-05 23:45:17] two_stage.py(154) : Completed representation epoch 20 at step 320, validation BCE 0.355759
+[2026-12-05 23:45:17] two_stage.py(154) : Completed representation epoch 21 at step 336, validation BCE 0.352880
+[2026-12-05 23:45:18] two_stage.py(154) : Completed representation epoch 22 at step 352, validation BCE 0.350986
+[2026-12-05 23:45:19] two_stage.py(154) : Completed representation epoch 23 at step 368, validation BCE 0.351828
+[2026-12-05 23:45:19] two_stage.py(154) : Completed representation epoch 24 at step 384, validation BCE 0.348977
+[2026-12-05 23:45:20] two_stage.py(154) : Completed representation epoch 25 at step 400, validation BCE 0.348022
+[2026-12-05 23:45:20] two_stage.py(154) : Completed representation epoch 26 at step 416, validation BCE 0.348458
+[2026-12-05 23:45:21] two_stage.py(154) : Completed representation epoch 27 at step 432, validation BCE 0.349216
+[2026-12-05 23:45:21] two_stage.py(154) : Completed representation epoch 28 at step 448, validation BCE 0.346602
+[2026-12-05 23:45:22] two_stage.py(154) : Completed representation epoch 29 at step 464, validation BCE 0.350063
+[2026-12-05 23:45:22] two_stage.py(154) : Completed representation epoch 30 at step 480, validation BCE 0.346311
+[2026-12-05 23:45:23] two_stage.py(154) : Completed representation epoch 31 at step 496, validation BCE 0.347287
+[2026-12-05 23:45:23] two_stage.py(154) : Completed representation epoch 32 at step 512, validation BCE 0.344095
+[2026-12-05 23:45:23] two_stage.py(154) : Completed representation epoch 33 at step 528, validation BCE 0.343811
+[2026-12-05 23:45:24] two_stage.py(154) : Completed representation epoch 34 at step 544, validation BCE 0.343697
+[2026-12-05 23:45:24] two_stage.py(154) : Completed representation epoch 35 at step 560, validation BCE 0.345716
+[2026-12-05 23:45:24] two_stage.py(154) : Completed representation epoch 36 at step 576, validation BCE 0.343105
+[2026-12-05 23:45:25] two_stage.py(154) : Completed representation epoch 37 at step 592, validation BCE 0.342377
+[2026-12-05 23:45:25] two_stage.py(154) : Completed representation epoch 38 at step 600, validation BCE 0.342925
+[2026-12-05 23:45:25] two_stage.py(175) : Representation gate passed: delta F1 0.02609, BCE reduction 1.29350
+[2026-12-05 23:46:14] two_stage.py(218) : Training started: stage=geometry max_updates=300, valid train anchors=957
+[2026-12-05 23:46:14] two_stage.py(246) : Completed geometry epoch 1 at step 30, validation KL 0.675195
+[2026-12-05 23:46:14] two_stage.py(246) : Completed geometry epoch 2 at step 60, validation KL 0.518952
+[2026-12-05 23:46:14] two_stage.py(246) : Completed geometry epoch 3 at step 90, validation KL 0.479361
+[2026-12-05 23:46:15] two_stage.py(246) : Completed geometry epoch 4 at step 120, validation KL 0.471061
+[2026-12-05 23:46:15] two_stage.py(246) : Completed geometry epoch 5 at step 150, validation KL 0.468243
+[2026-12-05 23:46:15] two_stage.py(246) : Completed geometry epoch 6 at step 180, validation KL 0.467283
+[2026-12-05 23:46:15] two_stage.py(246) : Completed geometry epoch 7 at step 210, validation KL 0.466167
+[2026-12-05 23:46:15] two_stage.py(246) : Completed geometry epoch 8 at step 240, validation KL 0.465336
+[2026-12-05 23:46:16] two_stage.py(246) : Completed geometry epoch 9 at step 270, validation KL 0.463930
+[2026-12-05 23:46:16] two_stage.py(246) : Completed geometry epoch 10 at step 300, validation KL 0.464530
+[2026-12-05 23:47:49] train.py(241) : Run finished: status=completed elapsed=187.22s

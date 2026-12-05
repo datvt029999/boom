@@ -1,0 +1,2 @@
+{"run": "2026-12-05_23-44-42-649940_UTC+07__elastic_geometry_smoke_tsp50", "time": "2026-12-05T23:44:42.657934+07:00", "status": "started", "kind": "elastic_geometry_smoke_tsp50", "seed": 42}
+{"run": "2026-12-05_23-44-42-649940_UTC+07__elastic_geometry_smoke_tsp50", "time": "2026-12-05T23:47:49.853216+07:00", "status": "completed", "elapsed_seconds": 187.21581019996665}
