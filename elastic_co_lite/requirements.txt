@@ -1,0 +1,7 @@
+torch==2.6.0+cpu
+numpy==2.5.5
+PyYAML==6.0.3
+matplotlib==3.11.2
+pytest==9.2.0
+tqdm==4.67.1
+# Optional offline reference provider used in the validation supplement: ortools==9.15.6755.

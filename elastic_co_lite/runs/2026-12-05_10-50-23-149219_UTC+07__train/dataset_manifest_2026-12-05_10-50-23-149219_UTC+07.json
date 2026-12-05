@@ -1,0 +1,114 @@
+{
+  "seed": 42,
+  "size": 100,
+  "stream_keys": "[seed,N,split_id,instance,stage,anchor,slot]",
+  "split_ids": {
+    "train": 11,
+    "val": 22,
+    "test": 33
+  },
+  "splits": {
+    "train": {
+      "count": 2000,
+      "sha256": "ade5c4cf6c1a33bd010fac447b1cbf5b1f0c0e1ddbf9ad39a3fbb756f001ac1e",
+      "path": "C:\\Users\\Long_He\\Downloads\\Can xong gap\\prj\\elastic_co_lite\\runs\\2026-12-05_10-50-23-149219_UTC+07__train\\train_pool_2026-12-05_10-50-23-149219_UTC+07.npz",
+      "seconds": 862.3730671000085,
+      "invalid_fraction": 0.14157421874999998,
+      "duplicate_anchor_slots": 0,
+      "coverage_by_anchor_slot": [
+        1.0,
+        1.0,
+        1.0,
+        0.9575,
+        0.9255,
+        0.921,
+        0.916,
+        0.933
+      ],
+      "mean_cost_by_slot": [
+        52.00395202822885,
+        9.680315804155345,
+        26.094656710227923,
+        17.60311269721801,
+        8.24092544126937,
+        8.233491287541083,
+        8.230086291366508,
+        8.234761745832744
+      ],
+      "certified_by_slot": [
+        0.0,
+        0.0,
+        0.0,
+        0.325,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "positive_by_operator": [
+        0.096484375,
+        0.084515625,
+        0.62065625,
+        0.637546875
+      ],
+      "reward_quantiles": [
+        0.0,
+        0.0,
+        0.7167686181061536,
+        0.7978414278786142
+      ],
+      "mean_positive_ess": 4.812439305355083
+    },
+    "val": {
+      "count": 200,
+      "sha256": "3661564463856f53757f19d6beb50c753e2e47815eec84dac82361c3a6ed6baf",
+      "path": "C:\\Users\\Long_He\\Downloads\\Can xong gap\\prj\\elastic_co_lite\\runs\\2026-12-05_10-50-23-149219_UTC+07__train\\val_pool_2026-12-05_10-50-23-149219_UTC+07.npz",
+      "seconds": 82.38609230000293,
+      "invalid_fraction": 0.14351562500000004,
+      "duplicate_anchor_slots": 0,
+      "coverage_by_anchor_slot": [
+        1.0,
+        1.0,
+        1.0,
+        0.945,
+        0.905,
+        0.92,
+        0.905,
+        0.905
+      ],
+      "mean_cost_by_slot": [
+        52.10116203534939,
+        9.74461070320202,
+        27.488321113606425,
+        16.890216061066052,
+        8.237168186199451,
+        8.28131192808944,
+        8.250988806702024,
+        8.258436774928898
+      ],
+      "certified_by_slot": [
+        0.0,
+        0.0,
+        0.0,
+        0.34,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "positive_by_operator": [
+        0.095625,
+        0.08328125,
+        0.6159375,
+        0.63109375
+      ],
+      "reward_quantiles": [
+        0.0,
+        0.0,
+        0.7184892161493948,
+        0.7848317606545508
+      ],
+      "mean_positive_ess": 4.831042361224035
+    }
+  }
+}
