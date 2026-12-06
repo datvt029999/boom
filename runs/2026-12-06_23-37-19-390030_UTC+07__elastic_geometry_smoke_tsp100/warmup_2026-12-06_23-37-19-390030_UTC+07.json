@@ -1,0 +1,10 @@
+{
+  "backend": "NumPy / CPU PyTorch",
+  "jit_compile_s": 0,
+  "fixture_seed": 0,
+  "candidate_budget": 4,
+  "seconds_by_mode": {
+    "isotropic": 0.012492200010456145,
+    "full_geometry": 0.015702700009569526
+  }
+}

@@ -342,21 +342,50 @@ def main():
         "evaluation_options",
         {k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()},
     )
-    if cfg["training"].get("protocol")=="two_stage":
+    if cfg["training"].get("protocol") == "two_stage":
         from evaluation.controlled import evaluate_profile
-        if any(v is not None for v in (args.threads,args.seed,args.modes,args.candidate_budget,
-                                     args.time_budget,args.post_2opt_cap,args.test_coords)):
-            p.error("controlled evaluations take scientific settings from the resolved training config and validation lock")
-        if args.split=="test" and args.pilot:
+
+        if any(
+            v is not None
+            for v in (
+                args.threads,
+                args.seed,
+                args.modes,
+                args.candidate_budget,
+                args.time_budget,
+                args.post_2opt_cap,
+            )
+        ):
+            p.error(
+                "controlled evaluations take scientific settings from the resolved training config and validation lock"
+            )
+        if args.split == "test" and args.pilot:
             p.error("the locked test split uses all predeclared instances")
-        deadline = start+min(args.max_hours or 4.,4.)*3600
+        test_coords = (
+            load_test_coordinates(args.test_coords, cfg["problem"]["size"])
+            if args.test_coords
+            else None
+        )
+        deadline = start + min(args.max_hours or 4.0, 4.0) * 3600
         try:
-            evaluate_profile(cfg,model,data,run,args.checkpoint,state,deadline,args.experiment,
-                             args.split,args.pilot,args.locked_config)
+            evaluate_profile(
+                cfg,
+                model,
+                data,
+                run,
+                args.checkpoint,
+                state,
+                deadline,
+                args.experiment,
+                args.split,
+                args.pilot,
+                args.locked_config,
+                test_coords=test_coords,
+            )
         except BaseException as exc:
-            run.record("failed",error=repr(exc))
+            run.record("failed", error=repr(exc))
             raise
-        run.record("completed",elapsed_seconds=perf_counter()-start)
+        run.record("completed", elapsed_seconds=perf_counter() - start)
         return
     if args.locked_config:
         lock = yaml.safe_load(args.locked_config.read_text())

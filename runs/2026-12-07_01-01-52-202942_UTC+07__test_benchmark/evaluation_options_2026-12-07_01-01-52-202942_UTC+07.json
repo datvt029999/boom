@@ -1,0 +1,15 @@
+{
+  "checkpoint": "runs\\2026-12-06_23-37-19-390030_UTC+07__elastic_geometry_smoke_tsp100\\best_val_2026-12-06_23-37-19-390030_UTC+07.pt",
+  "experiment": "benchmark",
+  "split": "test",
+  "test_coords": "C:\\Users\\Long_He\\AppData\\Local\\Temp\\tsp100_test_first_100.pt",
+  "locked_config": "runs\\2026-12-06_23-37-19-390030_UTC+07__elastic_geometry_smoke_tsp100\\eval_locked_2026-12-06_23-37-19-390030_UTC+07.yaml",
+  "pilot": false,
+  "max_hours": 4.0,
+  "threads": null,
+  "seed": null,
+  "candidate_budget": null,
+  "time_budget": null,
+  "post_2opt_cap": null,
+  "modes": null
+}

@@ -1,5 +1,5 @@
 experiment:
-  name: elastic_geometry_smoke_tsp50
+  name: elastic_geometry_smoke_tsp100
   seed: 42
   device: cpu
   dtype: float32
@@ -14,15 +14,15 @@ problem:
   distance_rounding: false
   improve_tol: 1.0e-10
 data:
-  train_instances: 256
-  val_instances: 32
+  train_instances: 1024
+  val_instances: 256
   test_instances: 64
-  anchors_per_instance: 8
+  anchors_per_instance: 16
   anchor_counts:
-  - 1
-  - 1
+  - 2
   - 2
   - 4
+  - 8
   partial_anchor_2opt_caps:
   - 10
   offline_local_opt_cap: 200
@@ -87,14 +87,14 @@ training:
   neighbor_chunk_size: 16
   num_workers: 0
   protocol: two_stage
-  representation_updates: 600
-  batch_size: 16
-  lr: 0.001
-  geometry_updates: 300
-  geometry_batch_size: 32
-  geometry_lr: 0.001
+  representation_updates: 32000
+  batch_size: 32
+  lr: 0.0001
+  geometry_updates: 160000
+  geometry_batch_size: 16
+  geometry_lr: 0.0001
   shrinkage: 0.1
-  anchors_per_instance: 2
+  anchors_per_instance: 16
   rec_tours_per_anchor: 2
 
 # dd
