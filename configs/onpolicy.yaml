@@ -1,11 +1,11 @@
 experiment:
-  name: elastic_geometry_smoke_tsp100
+  name: elastic_onpolicy_tsp100
   seed: 42
   device: cpu
   dtype: float32
   num_threads: 4
   interop_threads: 1
-  pilot_walltime_hours: 4.0
+  pilot_walltime_hours: 4
   package: elastic_co_lite
 problem:
   name: euclidean_tsp
@@ -71,6 +71,10 @@ model:
     learn_scale: false
     trace_normalize: true
     covariance_floor: 0.0001
+    learn_sigma: true
+    sigma_init: 0.4
+    sigma_min: 0.05
+    sigma_max: 3.2
   decoder:
     film_hidden: 96
     film_activation: silu
@@ -86,7 +90,7 @@ training:
   grad_clip: 1.0
   neighbor_chunk_size: 16
   num_workers: 0
-  protocol: two_stage
+  protocol: onpolicy
   representation_updates: 32000
   batch_size: 32
   lr: 0.0001
@@ -112,6 +116,9 @@ search:
   - 0.1
   - 0.2
   - 0.4
+  - 0.8
+  - 1.6
+  - 3.2
 evaluation:
   pilot_instances: 16
   anchors_per_instance: 4
@@ -140,3 +147,37 @@ evaluation:
   primary_candidate: 128
   primary_time_s: 1.0
   direction_sigma: 0.1
+onpolicy:
+  train_instances: 512
+  anchors:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  val_instances: 64
+  val_anchors:
+  - 0
+  - 1
+  - 2
+  - 3
+  proposals: 64
+  rounds: 3
+  epochs_per_round: 20
+  batch_size: 64
+  lr: 0.0005
+  post_cap: 5
+  sigma_grid:
+  - 0.1
+  - 0.2
+  - 0.4
+  - 0.8
+  - 1.6
+  - 3.2
+  gamma_grid:
+  - 0.0
+  - 0.5
+  - 1.0

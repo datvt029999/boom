@@ -23,7 +23,9 @@ def make_kernel(model, c, z, mode, *, global_chol=None, wrong_chol=None):
         if mode in ("isotropic", "trace_matched"):
             return lambda x,y: x
         if mode == "full_geometry":
-            factor = torch.linalg.cholesky(model.M.shape(c,z))
+            # learned-sigma head: kernel already includes sigma, so the caller must use alpha=1.
+            cov = model.M.covariance(c,z) if model.M.learn_sigma else model.M.shape(c,z)
+            factor = torch.linalg.cholesky(cov)
         elif mode == "shuffled_trace_matched" and wrong_chol is not None:
             factor = wrong_chol
         else:

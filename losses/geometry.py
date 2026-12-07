@@ -75,3 +75,26 @@ def kl_gaussian(target, covariance, valid):
     if not torch.isfinite(result) or result < -1e-5:
         raise FloatingPointError(f"invalid KL: {result.item()}")
     return result
+
+
+def onpolicy_nll(delta, weight, covariance):
+    """Weighted Gaussian NLL of proposals delta[B,Q,d] under covariance[B,d,d], /d.
+
+    weight[B,Q] >= 0 is rescaled per row; rows with no positive weight are skipped. For fixed weights the
+    minimiser is Sigma = sum_q w_q delta_q delta_q^T, i.e. the same KL as kl_gaussian but on proposals
+    that the decoder actually turned into improvements.
+    """
+    valid = weight.sum(-1) > 0
+    if not valid.any():
+        return covariance.sum() * 0
+    cov = covariance[valid]
+    delta = delta[valid].detach().to(cov)
+    weight = weight[valid].detach().to(cov)
+    weight = weight / weight.sum(-1, keepdim=True)
+    chol, info = torch.linalg.cholesky_ex(cov)
+    if info.any():
+        raise FloatingPointError("Cholesky failed in onpolicy_nll")
+    y = torch.linalg.solve_triangular(chol, delta.mT, upper=False)
+    quad = y.square().sum(-2)
+    logdet = 2 * chol.diagonal(dim1=-2, dim2=-1).log().sum(-1)
+    return (0.5 * ((weight * quad).sum(-1) + logdet) / cov.size(-1)).mean()

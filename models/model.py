@@ -46,7 +46,9 @@ class ElasticCO(nn.Module):
         )
         self.M = MetricNetwork(
             self.context_dim, self.latent_dim, metric["hidden_dim"], self.rank,
-            learn_scale=metric.get("learn_scale", True), floor=metric.get("covariance_floor", 1e-4)
+            learn_scale=metric.get("learn_scale", True), floor=metric.get("covariance_floor", 1e-4),
+            learn_sigma=metric.get("learn_sigma", False), sigma_init=metric.get("sigma_init", 0.4),
+            sigma_min=metric.get("sigma_min", 0.05), sigma_max=metric.get("sigma_max", 3.0),
         )
         self.D = Decoder(
             self.hidden_dim,
