@@ -1,0 +1,26 @@
+{
+    "problem_size": 100,
+    "coordinate_distribution": "uniform",
+    "coordinate_min": 0.0,
+    "coordinate_max": 1.0,
+    "training_instances_per_seed": 512,
+    "test_instances_per_seed": 64,
+    "random_seeds": [
+        7,
+        8,
+        9
+    ],
+    "batch_size": 32,
+    "latent_dimension": 8,
+    "hidden_dimension": 32,
+    "metric_rank": 2,
+    "candidate_move_pool": 64,
+    "geometry_probes": 128,
+    "search_iterations": 32,
+    "proposals_per_iteration": 8,
+    "training_learning_rate": 0.002,
+    "decoder_adaptation_learning_rate": 0.02,
+    "utility_temperature": 0.25,
+    "covariance_shrinkage": 0.15,
+    "cpu_threads": 2
+}
