@@ -5,3 +5,8 @@ runs/
 ckpt/
 results/
 data/*.npz
+outputs/
+data/*.pt
+!data/tsp100_test_seed1235.pt
+!data/tsp100_train_seed1233.pt
+!data/tsp100_val_seed1234.pt

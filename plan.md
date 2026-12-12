@@ -41,7 +41,7 @@ Adapt to existing repo if appropriate, but preserve separation of responsibiliti
 configs/
   tsp100_smoke.yaml
   tsp100_full.yaml                  # optional larger profile; not needed to pass smoke
-src/elastic_co/
+elastic_co/
   config.py                        # load, validate, resolve CLI overrides
   logging_utils.py
   reproducibility.py
@@ -74,7 +74,7 @@ Keep entry points thin. Do not import configuration as mutable global state; pas
 Configure the Python standard `logging` module once at each entry point, with both console (tqdm-compatible) and file handlers. All module loggers use `logging.getLogger(__name__)`. Use INFO level by default, with timestamps down to seconds, actual source filename, actual source line number, and message. The format must be exactly:
 
 ```python
-format = '[%(asctime)s] %(filename)s(%(lineno)d) : %(message)s'
+format = '[%(asctime)s] %(filename)s(%(lineno)d): %(message)s'
 datefmt = '%Y-%m-%d %H:%M:%S'
 ```
 

@@ -1,12 +1,7 @@
-# CPU wheels for the base encoder, decoder and metric.
---extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.6.0+cpu
-numpy==2.5.5
-numba>=0.68,<0.69
-scipy
-psutil
-PyYAML==6.0.3
-matplotlib==3.11.2
-pytest==9.2.0
-tqdm==4.67.1
-# Optional experiments: ortools (GLS reference) and cma (E5).
+﻿torch>=2.6
+numpy
+PyYAML
+tqdm
+pytest
+matplotlib
+tzdata
